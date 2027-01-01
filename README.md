@@ -66,6 +66,7 @@ Tools that help keep prose voice and continuity clean as the series grows.
 - [AutoCrit](https://www.autocrit.com/) - Fiction-focused manuscript critique with genre-aware analysis options.
 - [Marlowe (Authors.ai)](https://authors.ai/marlowe/) - Analytical AI manuscript feedback on plot, pacing, and character for fiction.
 - [fiction-slop-lint](https://github.com/grades2018/fiction-slop-lint) - Free, offline linter (by this list's curator) that flags stock phrases, cliche beats, and repetition in fiction drafts, plus a [browser version](https://grades2018.github.io/fiction-slop-lint/). Not an AI detector.
+- [Revise AI](https://www.revise.net/) - AI writing editor that suggests grammar, clarity, and style improvements as tracked changes the author accepts or rejects, helping keep a consistent voice across a series.
 
 ## Formatting & Export
 
