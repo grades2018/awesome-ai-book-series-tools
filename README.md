@@ -48,6 +48,7 @@ Encyclopedia-style tools for settings, maps, and lore that span multiple books.
 - [World Anvil](https://www.worldanvil.com/) - Worldbuilding wiki for settings, timelines, and character encyclopedias.
 - [Kanka](https://kanka.io/) - Worldbuilding wiki for characters, locations, organizations, and calendars.
 - [LegendKeeper](https://www.legendkeeper.com/) - Visual wiki/map notebook for series bibles and location lore.
+- [Quarry](https://thestoryshack.com/writer/) - Keep a series bible with linked characters, locations and maps across books.
 
 ## Plotting Across Volumes
 
