@@ -30,6 +30,7 @@ Long-form writing platforms with strong multi-book or continuity-aware workflows
 - [NovelPad](https://www.novelpad.co/) - Browser novel editor with plotting boards, goals, and AI-assisted drafting.
 - [Squibler](https://www.squibler.io/) - Book writing platform with AI drafting, outlines, and manuscript organization.
 - [NovelAI](https://novelai.net/) - Storytelling-focused AI for prose generation and fiction experimentation.
+- [Maliang Writer](https://maliangwriter.com/en/) - Author-led long-form novel workspace (rolling out internationally as Novelfellow) with automatic chapter-level story archives, earlier-volume archiving, whole-book consistency checks, and inline keep-or-revert editing.
 
 ## Series Bibles & Continuity
 
